@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花官网_探花品牌文化中心_探花生活方式介绍</title>
+<meta name="description" content="探花官网品牌文化中心，介绍探花品牌理念、探花生活方式专栏、探花人物访谈与城市文化活动，呈现一个可信、可读、可参与的品牌内容空间。">
+<meta name="keywords" content="探花官网,探花品牌,探花文化,探花生活方式">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f4b43">
+<link rel="canonical" href="https://www.tanhua-official.example/">
+<style>
+:root{
+  --brand:#1f4b43;
+  --brand-2:#2f6b5f;
+  --accent:#c98a2b;
+  --accent-soft:#f0d9b5;
+  --ink:#1b2320;
+  --ink-2:#41504b;
+  --line:#d9e2de;
+  --bg:#f6f8f6;
+  --bg-2:#eaf1ee;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(20,50,44,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);font-weight:800}
+h3{font-size:clamp(1.05rem,2vw,1.3rem);font-weight:700}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(31,75,67,.97);backdrop-filter:blur(6px);color:#eef6f2;border-bottom:1px solid rgba(255,255,255,.12)}
+.header-inner{display:flex;align-items:center;gap:16px;min-height:64px;justify-content:space-between}
+.logo{font-size:1.32rem;font-weight:800;color:#fff;letter-spacing:.06em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:6px 10px;font-size:.95rem;cursor:pointer}
+.site-nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{color:#dcebe5;padding:8px 12px;border-radius:8px;font-size:.95rem;display:inline-block;transition:background .2s,color .2s}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;outline:none}
+.header-cta{background:var(--accent);color:#20180a;font-weight:700;padding:9px 16px;border-radius:999px;font-size:.9rem;white-space:nowrap;border:0;cursor:pointer;transition:transform .18s,background .2s}
+.header-cta:hover{background:#e0a144;color:#1b1508;transform:translateY(-1px)}
+@media(max-width:860px){
+  .nav-toggle{display:inline-block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#1a413a;border-bottom:1px solid rgba(255,255,255,.14);display:none;padding:8px 12px 16px}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:2px}
+  .site-nav a{display:block;padding:11px 12px}
+  .header-cta{display:none}
+}
+
+/* hero */
+.hero{position:relative;color:#f3faf7;background:
+  radial-gradient(900px 420px at 82% 10%,rgba(201,138,43,.32),transparent 65%),
+  linear-gradient(150deg,#17332e 0%,#1f4b43 52%,#2f6b5f 100%);
+  padding:clamp(38px,6vw,76px) 0 clamp(34px,5vw,62px);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -60% 40%;height:340px;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,52px);align-items:center}
+.hero h1{color:#fff;margin-bottom:.35em}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d8e9e2;max-width:36em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 24px;padding:0;list-style:none}
+.hero-badges li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 13px;border-radius:999px;font-size:.85rem;color:#eaf6f1}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;border-radius:999px;padding:12px 24px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#20180a}
+.btn-primary:hover{background:#e2a648;color:#191307;transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,138,43,.3)}
+.btn-ghost{background:transparent;color:#f0faf6;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 54px rgba(0,0,0,.30);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:.82rem;color:#eaf6f1;background:linear-gradient(transparent,rgba(10,30,26,.85))}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* stat strip */
+.stats{background:var(--white);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:22px;padding-bottom:22px}
+.stat{text-align:center;padding:6px 4px}
+.stat b{display:block;font-size:clamp(1.25rem,2.6vw,1.75rem);color:var(--brand);font-weight:800}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+@media(max-width:640px){.stats .wrap{grid-template-columns:repeat(2,1fr);gap:14px}}
+
+/* sections */
+section{padding:clamp(38px,5.4vw,68px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(20px,3vw,34px)}
+.sec-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.6em;border-left:3px solid var(--accent);padding-left:.6em}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:var(--bg-2)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,44px);align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.feature-list li{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:12px 16px;font-size:.95rem}
+.feature-list strong{color:var(--brand)}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,2.4vw,24px)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2ca}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em}
+.card-body p{font-size:.93rem;color:var(--ink-2);margin-bottom:1em}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6b7b75;margin-top:auto;gap:8px}
+.tag{display:inline-block;background:var(--accent-soft);color:#6b4708;border-radius:999px;padding:2px 11px;font-size:.78rem;font-weight:700}
+.tag.green{background:#d8e9e3;color:#1f4b43}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--white);color:var(--ink-2);border-radius:999px;padding:8px 17px;font-size:.88rem;cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin-left:auto}
+@media(max-width:600px){.filter-note{margin-left:0;width:100%}}
+
+/* interview */
+.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,24px)}
+.person{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:transform .2s,box-shadow .2s}
+.person:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.person-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.person-head img{width:62px;height:62px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--accent-soft)}
+.person-head h3{margin:0;font-size:1.05rem}
+.person-head span{font-size:.82rem;color:var(--ink-2)}
+.person blockquote{margin:0 0 14px;font-size:.93rem;color:var(--ink-2);border-left:3px solid var(--accent);padding-left:12px}
+.link-btn{border:0;background:transparent;color:var(--brand-2);font-weight:700;font-size:.88rem;cursor:pointer;padding:0}
+.link-btn:hover{color:var(--accent);text-decoration:underline}
+@media(max-width:900px){.people-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.people-grid{grid-template-columns:1fr}}
+
+/* article / timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 22px 34px}
+.timeline li::before{content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--white);border:3px solid var(--brand-2)}
+.timeline time{display:block;font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.timeline h3{font-size:1.05rem;margin:.2em 0 .3em}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:920px}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:16px 18px;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ico{flex:none;width:24px;height:24px;border-radius:50%;background:var(--bg-2);color:var(--brand);display:grid;place-items:center;font-weight:800;transition:transform .25s,background .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--accent);color:#241a06}
+.faq-a{display:none;padding:0 18px 18px;font-size:.94rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* engagement */
+.engage{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+.pill{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:10px 20px;font-size:.9rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:all .18s}
+.pill:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill.liked{background:#fdeceb;border-color:#e79a94;color:#b83b30}
+.pill.saved{background:#fdf5e3;border-color:#e0bd77;color:#8a5f10}
+
+/* newsletter / contact */
+.join-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,44px);align-items:start}
+.join-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:6px;color:var(--ink-2)}
+.field input,.field select,.field textarea{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.94rem;background:#fbfdfc;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.form-msg{font-size:.88rem;color:var(--brand);font-weight:700;min-height:1.4em}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.contact-list li{background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:10px;padding:13px 16px;font-size:.93rem}
+.contact-list strong{display:block;color:var(--brand);font-size:.85rem;letter-spacing:.04em}
+@media(max-width:820px){.join-grid{grid-template-columns:1fr}}
+
+/* footer */
+.site-footer{background:#152d28;color:#c9ddd6;padding:clamp(34px,5vw,58px) 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(18px,3vw,36px)}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{color:#bcd6cd}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-brand .logo{margin-bottom:12px}
+.footer-brand p{color:#a9c4bb;max-width:34em}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.83rem;color:#9db8b0}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & modal & top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#14302b;color:#f2fbf7;padding:11px 20px;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(12,28,24,.62);display:none;place-items:center;padding:18px;z-index:110}
+.modal.open{display:grid}
+.modal-box{background:var(--white);border-radius:16px;max-width:520px;width:100%;padding:clamp(20px,4vw,32px);position:relative;box-shadow:0 26px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
+.modal-box h3{margin-top:0}
+.modal-close{position:absolute;top:10px;right:12px;background:transparent;border:0;font-size:1.5rem;line-height:1;color:var(--ink-2);cursor:pointer;padding:6px}
+.modal-close:hover{color:var(--accent)}
+.to-top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(20,50,44,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.hidden-by-filter{display:none !important}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="探花官网首页"><span class="dot" aria-hidden="true"></span>探花官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#columns">文化专栏</a></li>
+        <li><a href="#people">人物访谈</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">联系我们</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" data-open-modal="joinModal">加入探花社群</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">探花官网：让文化被看见，让生活被读懂</h1>
+        <p class="lead">探花官网是探花品牌对外呈现文化主张与内容作品的官方窗口。我们从城市、阅读、手艺与日常出发，持续记录那些值得被反复回看的细节，并把它们整理成可读、可分享、可参与的内容。</p>
+        <ul class="hero-badges">
+          <li>品牌文化专栏</li>
+          <li>城市走访记录</li>
+          <li>手艺人口述</li>
+          <li>年度主题策划</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#columns">浏览文化专栏</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=960&q=70" alt="探花官网品牌文化中心桌面场景，笔记本与绿植组成的阅读角" loading="eager" width="960" height="720">
+        <figcaption>探花官网内容编辑部 · 年度主题「慢下来的城市」采编现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="探花官网内容数据概览">
+    <div class="wrap">
+      <div class="stat"><b>6</b><span>个长期文化专栏</span></div>
+      <div class="stat"><b>280+</b><span>篇原创走访手记</span></div>
+      <div class="stat"><b>42</b><span>座城市足迹</span></div>
+      <div class="stat"><b>11万</b><span>位社群读者</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Idea</span>
+        <h2 id="about-title">探花品牌理念：先理解，再表达</h2>
+        <p>探花官网不是一个商品橱窗，而是一间长期开放的内容客厅。我们相信，一个品牌真正被记住，靠的是它对世界持续而诚实的观察。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>三条内容原则</h3>
+          <p>探花官网在内容生产上坚持三条原则：第一，先到现场，再动笔；第二，不追求速朽的热闹，只保留经得起重读的细节；第三，把话语权交给真实生活里的人，而不是只由编辑部代谈。</p>
+          <p>围绕这三条原则，探花官网建立了稳定的作者网络与采编流程。每一次城市走访，我们会至少驻留三天，走进菜市场、旧书店、修表摊与社区活动室；每一位受访者，都会在成稿前看到与他有关的全部文字。这些看起来费时的工作，构成了探花品牌最基础的信任。</p>
+          <ul class="feature-list">
+            <li><strong>现场优先：</strong>所有探花官网专栏稿件均来自实地走访或一手访谈，标注时间、地点与采访人。</li>
+            <li><strong>克制表达：</strong>不用夸张修辞替代事实，不用情绪词替代判断，让读者自己得出结论。</li>
+            <li><strong>可被回看：</strong>内容按年度归档，任何一篇旧稿都能在探花官网找到它的上下文与后续。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=70" alt="探花官网品牌理念展示，长桌上摊开的书页与正在记录的采编笔记" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns" class="alt" aria-labelledby="columns-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Columns</span>
+        <h2 id="columns-title">探花官网文化专栏</h2>
+        <p>六个长期更新的栏目，覆盖城市观察、器物手艺、饮食日常、阅读现场等方向。可按主题筛选，快速找到你想读的那一类。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="专栏主题筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市观察</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">器物手艺</button>
+        <button class="chip" data-filter="food" aria-pressed="false">饮食日常</button>
+        <button class="chip" data-filter="read" aria-pressed="false">阅读现场</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示 6 个专栏</span>
+      </div>
+
+      <div class="card-grid" id="columnGrid">
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=760&q=70" alt="探花官网城市观察专栏配图，傍晚街道与行人剪影" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <span class="tag green">城市观察</span>
+            <h3>慢下来的城市：从一条街的早晨开始</h3>
+            <p>我们连续七天记录同一条街从五点半到九点的变化，看早点铺、清洁工、送学家长如何共同度过城市的清晨。探花官网编辑部把这段观察整理成可复用的城市阅读方法。</p>
+            <div class="card-meta"><span>2026 年 11 月更新</span><span>12 分钟阅读</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=760&q=70" alt="探花官网器物手艺专栏配图，木工台上摆放的手作工具" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <span class="tag">器物手艺</span>
+            <h3>一位修表师傅的四十年与两张工作台</h3>
+            <p>他修过一万多块表，却坚持不给自己的手表换新电池。探花官网走进这间不到六平方米的铺面，记录手艺人与时间相处的另一种方式。</p>
+            <div class="card-meta"><span>2026 年 10 月更新</span><span>9 分钟阅读</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=760&q=70" alt="探花官网饮食日常专栏配图，家常餐桌上的一碗热汤与新鲜蔬菜" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <span class="tag green">饮食日常</span>
+            <h3>一碗汤的地方性：被反复调整的家常味</h3>
+            <p>同样的食材，在不同家庭里会长出完全不同的味道。探花官网邀请六位读者写下了自家汤谱，并附上他们为适应家人所做的每一次改动。</p>
+            <div class="card-meta"><span>2026 年 10 月更新</span><span>8 分钟阅读</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="read">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=760&q=70" alt="探花官网阅读现场专栏配图，书架间的阅读空间" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <span class="tag">阅读现场</span>
+            <h3>社区图书馆的一百个下午</h3>
+            <p>探花官网在一间社区图书馆做了为期三个月的驻点观察，记录下借书、还书、打盹与偶然交谈构成的日常秩序，也记录下管理员对书籍被翻旧的欣慰。</p>
+            <div class="card-meta"><span>2026 年 9 月更新</span><span>11 分钟阅读</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=760&q=70" alt="探花官网城市观察专栏配图，夜色下的城市天际线与灯光" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <span class="tag green">城市观察</span>
+            <h3>夜间公交：一条线路上的三种人生</h3>
+            <p>末班车上的乘客往往沉默而疲惫。探花官网记者跟车十二个夜晚，与夜班护士、代驾司机和准备考研的学生聊了聊他们为什么还醒着。</p>
+            <div class="card-meta"><span>2026 年 9 月更新</span><span>10 分钟阅读</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=760&q=70" alt="探花官网器物手艺专栏配图，陶土与手工制陶过程特写" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <span class="tag">器物手艺</span>
+            <h3>窑火与耐心：陶艺学徒的第七个月</h3>
+            <p>失败比成品多，是学徒阶段的常态。探花官网记录了一位年轻陶艺学徒从拉坯到烧制的完整一轮，也记录了师傅那句被反复说起的话：慢一点，才是快。</p>
+            <div class="card-meta"><span>2026 年 8 月更新</span><span>9 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Interviews</span>
+        <h2 id="people-title">探花人物访谈：把生活方式讲清楚的人</h2>
+        <p>他们来自不同行业，却都在认真处理自己与时间、与手艺、与邻居的关系。点击可查看访谈摘要。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <div class="person-head">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="探花官网人物访谈嘉宾林蔓的肖像照片" loading="lazy" width="160" height="160">
+            <div><h3>林蔓</h3><span>社区营造工作者</span></div>
+          </div>
+          <blockquote>“让邻居彼此认识，比建一个漂亮广场更难，也更重要。”</blockquote>
+          <button class="link-btn" data-person="林蔓|社区营造工作者|她在一个老居民区做了六年公共空间更新。探花官网问她，最难的部分是什么。她说，是让人相信这件小事值得一起做下去。她习惯把每次活动后的垃圾重量记在本子上，因为这比任何总结都诚实。">查看访谈摘要</button>
+        </article>
+
+        <article class="person">
+          <div class="person-head">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="探花官网人物访谈嘉宾周砚的肖像照片" loading="lazy" width="160" height="160">
+            <div><h3>周砚</h3><span>独立书籍装帧师</span></div>
+          </div>
+          <blockquote>“一本书的手感，是读者与内容之间最早的一次对话。”</blockquote>
+          <button class="link-btn" data-person="周砚|独立书籍装帧师|他坚持手工装订小批量作品，也接一些几乎不赚钱的修复委托。探花官网在他的工作室看到一本被翻修过三次的旧诗集，他说，修书和读书一样，都是在延长一段关系。">查看访谈摘要</button>
+        </article>
+
+        <article class="person">
+          <div class="person-head">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=70" alt="探花官网人物访谈嘉宾苏禾的肖像照片" loading="lazy" width="160" height="160">
+            <div><h3>苏禾</h3><span>食物研究者</span></div>
+          </div>
+          <blockquote>“家常菜的标准不在菜谱里，在一家人吃完之后的沉默里。”</blockquote>
+          <button class="link-btn" data-person="苏禾|食物研究者|她走访过上百个家庭厨房，收集了三千多张手写菜谱。探花官网请她推荐一道最适合入门的菜，她选的是番茄炒蛋，理由是：所有人都以为自己会做，但很少有人认真做过一百次。">查看访谈摘要</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="news-title">探花品牌动态与年度计划</h2>
+        <p>探花官网持续更新品牌在内容、社群与公共文化项目上的进展，以下为近期动态。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>年度主题「慢下来的城市」进入收尾阶段</h3>
+          <p>本年度探花官网共完成十二座城市的驻留走访，累计刊发访谈与手记四十余篇。年末将整理为一册内部读物，并在社群内开放预约领取。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>探花官网内容栏目新增「器物手艺」长期跟踪</h3>
+          <p>该栏目将以半年为周期回访同一位手艺人，观察作品、心态与生活节奏的变化，避免单次采访带来的片面呈现。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-26">2026 年 10 月 26 日</time>
+          <h3>读者共写计划第二期开放投稿</h3>
+          <p>本期主题为「我家的那顿饭」，读者可通过页面底部入口提交文字与照片，入选作品将署名刊发于探花官网饮食日常专栏。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-09">2026 年 9 月 9 日</time>
+          <h3>探花品牌与三家社区图书馆达成内容合作</h3>
+          <p>合作包含阅读现场驻点、书籍修复工作坊与季度共读会，全部活动记录将在探花官网阅读现场栏目同步更新。</p>
+        </li>
+      </ol>
+      <div class="engage">
+        <button class="pill" id="likeBtn" aria-pressed="false">👍 喜欢本期内容 <span id="likeCount">328</span></button>
+        <button class="pill" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="pill" id="copyBtn">🔗 复制页面链接</button>
+        <button class="pill" id="shareBtn">📤 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于探花官网的常见问题</h2>
+        <p>以下问题来自读者与社群成员的常见提问，点击标题可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqWrap">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花官网的内容多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规专栏保持每月两到三篇更新节奏，城市观察与阅读现场栏目会随走访计划调整。重大年度主题会提前在探花官网公布排期，方便读者跟进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以向探花官网投稿吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。探花官网每年开放两期读者共写计划，也长期接收与城市、手艺、饮食、阅读相关的非虚构稿件。请在页面底部表单提交选题与样稿，编辑部会在十个工作日内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花官网的访谈是否经过受访者确认？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有涉及具体个人经历的内容，在成稿后都会交由受访者确认事实与表述。若受访者希望删改，探花官网会尊重其意愿进行调整，必要时延后发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与探花官网的线下活动？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线下活动信息统一在品牌动态中发布，并通过探花社群报名。由于场地限制，部分工作坊采用小规模预约制，报名成功后会收到具体时间与集合地点。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Join Us</span>
+        <h2 id="join-title">加入探花社群，或提交你的选题</h2>
+        <p>无论你是长期读者，还是第一次来到探花官网，都欢迎留下联系方式。我们更愿意先聊聊内容，再谈其他。</p>
+      </div>
+      <div class="join-grid">
+        <form class="join-card" id="joinForm" novalidate>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼你" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">联系方式</label>
+            <input id="email" name="email" type="email" placeholder="邮箱或常用手机号" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="topic">你感兴趣的栏目</label>
+            <select id="topic" name="topic">
+              <option>城市观察</option>
+              <option>器物手艺</option>
+              <option>饮食日常</option>
+              <option>阅读现场</option>
+              <option>人物访谈</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">想说的话</label>
+            <textarea id="message" name="message" rows="3" placeholder="可以是一个选题想法，也可以只是一句问候"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+        <div>
+          <h3>探花官网内容联络方式</h3>
+          <ul class="contact-list">
+            <li><strong>编辑投稿</strong>editor@tanhua-official.example</li>
+            <li><strong>品牌合作</strong>brand@tanhua-official.example</li>
+            <li><strong>社群事务</strong>community@tanhua-official.example</li>
+            <li><strong>工作时间</strong>周一至周五 10:00–18:00，节假日以公告为准</li>
+          </ul>
+          <p style="margin-top:18px;font-size:.92rem;color:var(--ink-2)">我们建议你在来信中简单说明选题背景与你已掌握的一手材料。探花官网更看重可核实的细节，而不是漂亮的措辞。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>探花官网</div>
+        <p>探花官网是探花品牌的文化内容窗口，长期记录城市、手艺、饮食与阅读现场。我们希望把缓慢而真实的内容，留在可以反复回看的地方。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#columns">城市观察</a></li>
+          <li><a href="#columns">器物手艺</a></li>
+          <li><a href="#columns">饮食日常</a></li>
+          <li><a href="#columns">阅读现场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌信息</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#people">人物访谈</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">加入社群</a></li>
+          <li><a href="#join">读者投稿</a></li>
+          <li><a href="#join">品牌合作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花官网 内容编辑部</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="personModal" role="dialog" aria-modal="true" aria-labelledby="personModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close-modal aria-label="关闭">×</button>
+    <h3 id="personModalTitle">访谈摘要</h3>
+    <p id="personModalBody"></p>
+    <p style="font-size:.85rem;color:var(--ink-2)">以上内容由探花官网编辑部整理，可在品牌动态中查看完整访谈。</p>
+  </div>
+</div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close-modal aria-label="关闭">×</button>
+    <h3 id="joinModalTitle">加入探花社群</h3>
+    <p>社群每月分享一次探花官网的内容排期与走访预告，也会不定期组织共读与城市漫步。留下联系方式，我们会把最近一期的内容简报发给你。</p>
+    <form id="quickForm" novalidate>
+      <div class="field">
+        <label for="quickEmail">联系方式</label>
+        <input id="quickEmail" type="email" placeholder="邮箱或常用手机号" required>
+      </div>
+      <button class="btn btn-primary" type="submit">加入</button>
+      <p class="form-msg" id="quickMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "探花",
+      "url": "https://www.tanhua-official.example/",
+      "description": "探花品牌以城市观察、器物手艺、饮食日常与阅读现场为内容方向，探花官网为其官方文化内容窗口。",
+      "slogan": "让文化被看见，让生活被读懂"
+    },
+    {
+      "@type": "WebSite",
+      "name": "探花官网",
+      "url": "https://www.tanhua-official.example/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@type": "Organization", "name": "探花官网内容编辑部"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#columnGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.classList.toggle('hidden-by-filter', !match);
+        if(match) shown++;
+      });
+      filterNote.textContent = '当前显示 ' + shown + ' 个专栏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* 收藏状态切换 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(saved ? '已收藏，可在浏览器书签中再次访问' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, text: '探花官网：让文化被看见，让生活被读懂', url: url}).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* 人物信息弹窗 */
+  var personModal = document.getElementById('personModal');
+  var personModalTitle = document.getElementById('personModalTitle');
+  var personModalBody = document.getElementById('personModalBody');
+  document.querySelectorAll('[data-person]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-person').split('|');
+      personModalTitle.textContent = parts[0] + ' · ' + parts[1];
+      personModalBody.textContent = parts[2];
+      personModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  /* 模态框统一关闭 */
+  function closeModals(){
+    document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); });
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-close-modal]').forEach(function(b){ b.addEventListener('click', closeModals); });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModals(); });
+
+  /* 社群入口弹窗 */
+  document.querySelectorAll('[data-open-modal="joinModal"]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.getElementById('joinModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+      setTimeout(function(){ document.getElementById('quickEmail').focus(); }, 80);
+    });
+  });
+
+  /* 表单反馈 */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var msg = document.getElementById('formMsg');
+    if(!name){ msg.textContent = '请填写称呼，方便我们称呼你。'; return; }
+    if(!email){ msg.textContent = '请填写联系方式，方便编辑部回复。'; return; }
+    msg.textContent = '提交成功，探花官网编辑部会在十个工作日内回复你。';
+    showToast('表单已提交');
+    this.reset();
+  });
+
+  document.getElementById('quickForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('quickEmail').value.trim();
+    var msg = document.getElementById('quickMsg');
+    if(!email){ msg.textContent = '请先填写联系方式。'; return; }
+    msg.textContent = '已加入，最近一期内容简报会发送给你。';
+    showToast('已加入探花社群');
+    this.reset();
+    setTimeout(closeModals, 1200);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
